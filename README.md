@@ -1,4 +1,4 @@
-# ADS QUIZ 
+# ADS QUIZ (CODE SNIPPETS)
 
 ## Topics 
 
