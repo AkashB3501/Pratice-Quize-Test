@@ -1,4 +1,4 @@
-# ADS QUIZ – CODE SNIPPETS
+# ADS QUIZ 
 
 ## Topics 
 
@@ -60,6 +60,7 @@ System.out.println(map.size()+" "+map.get(1));
 
 
 
+
 ## 3. Output?
 ```
 LinkedList<Integer> list = new LinkedList<>();
@@ -78,7 +79,7 @@ System.out.println(list);
 
 
 
-## 4. Output? (Bubble Sort Example)
+## 4. Output? 
 
 ```
 int[] arr = {4,2,3,10,9,18};
@@ -108,7 +109,10 @@ System.out.println(Arrays.toString(arr));
 
 ---
 
-## 5. 
+
+
+
+## 5.What will be the output?  
 ```
 class Node {
     int data;
