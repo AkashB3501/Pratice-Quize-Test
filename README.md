@@ -38,6 +38,9 @@ System.out.print(q.remove());
 
 
 
+
+
+
 ## 2. Output? 
 ```
 HashMap<Integer,String> map = new HashMap<>();
@@ -61,6 +64,10 @@ System.out.println(map.size()+" "+map.get(1));
 
 
 
+
+
+
+
 ## 3. Output?
 ```
 LinkedList<Integer> list = new LinkedList<>();
@@ -76,6 +83,11 @@ System.out.println(list);
 4. Compilation error  
 
 ---
+
+
+
+
+
 
 
 
@@ -108,6 +120,10 @@ System.out.println(Arrays.toString(arr));
 
 
 ---
+
+
+
+
 
 
 
